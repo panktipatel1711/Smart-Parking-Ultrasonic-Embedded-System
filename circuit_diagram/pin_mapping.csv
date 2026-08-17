@@ -1,0 +1,21 @@
+Subsystem,Signal,ESP32 GPIO,Direction,Connected Target Pin
+Display,I2C SDA,GPIO 21,Bidirectional,SSD1306 OLED SDA
+Display,I2C SCL,GPIO 22,Output,SSD1306 OLED SCL
+Gate Actuator,PWM Signal,GPIO 18,Output (LEDC),SG90 Orange Wire
+Alert Alarm,Buzzer Pin,GPIO 19,Output,Active Buzzer +
+Bay 1 Sensor,TRIG 1,GPIO 5,Output,HC-SR04 #1 TRIG
+Bay 1 Sensor,ECHO 1,GPIO 17,Input (Divider),HC-SR04 #1 ECHO
+Bay 1 LEDs,Green LED 1,GPIO 14,Output,Green LED Anode (+220R)
+Bay 1 LEDs,Red LED 1,GPIO 2,Output,Red LED Anode (+220R)
+Bay 2 Sensor,TRIG 2,GPIO 16,Output,HC-SR04 #2 TRIG
+Bay 2 Sensor,ECHO 2,GPIO 4,Input (Divider),HC-SR04 #2 ECHO
+Bay 2 LEDs,Green LED 2,GPIO 27,Output,Green LED Anode (+220R)
+Bay 2 LEDs,Red LED 2,GPIO 12,Output,Red LED Anode (+220R)
+Bay 3 Sensor,TRIG 3,GPIO 26,Output,HC-SR04 #3 TRIG
+Bay 3 Sensor,ECHO 3,GPIO 33,Input (Divider),HC-SR04 #3 ECHO
+Bay 3 LEDs,Green LED 3,GPIO 25,Output,Green LED Anode (+220R)
+Bay 3 LEDs,Red LED 3,GPIO 23,Output,Red LED Anode (+220R)
+Bay 4 Sensor,TRIG 4,GPIO 32,Output,HC-SR04 #4 TRIG
+Bay 4 Sensor,ECHO 4,GPIO 35,Input (Divider),HC-SR04 #4 ECHO
+Bay 4 LEDs,Green LED 4,GPIO 15,Output,Green LED Anode (+220R)
+Bay 4 LEDs,Red LED 4,GPIO 13,Output,Red LED Anode (+220R)

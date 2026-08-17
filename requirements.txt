@@ -1,0 +1,26 @@
+# ==============================================================================
+# Smart Parking System using Ultrasonic Sensors - Project Dependencies
+# ==============================================================================
+
+# --- Embedded Firmware Build & Upload Toolchain ---
+platformio>=6.1.15         # Cross-platform embedded build system & library manager
+pyserial>=3.5              # Real-time UART Serial communication with ESP32/Arduino
+esptool>=4.7.0             # Official Espressif ROM bootloader utility for flashing ESP32
+
+# --- Serial Monitor & Telemetry Dashboard (Python Interface) ---
+matplotlib>=3.8.4          # Plotting real-time parking occupancy and sensor distance curves
+numpy>=1.26.4              # Array processing for sensor data logging & trimmed-mean testing
+pandas>=2.2.2              # Handling calibration datasets and CSV test logs
+
+# --- IoT & Remote Telemetry (Optional MQTT/REST Gateway) ---
+paho-mqtt>=2.0.0           # MQTT client for pushing telemetry to cloud brokers
+requests>=2.31.0           # HTTP client to fetch live data from the ESP32 Web Server
+websockets>=12.0           # Low-latency bi-directional slot telemetry stream
+
+# --- Testing & Quality Assurance ---
+pytest>=8.1.1              # Unit testing framework for distance algorithms & state engines
+pytest-mock>=3.14.0        # Mocking serial ports and ultrasonic sensor inputs
+
+# --- Documentation & Formatting ---
+black>=24.4.2              # Code formatter for Python telemetry scripts
+flake8>=7.0.0              # Linting and style checker

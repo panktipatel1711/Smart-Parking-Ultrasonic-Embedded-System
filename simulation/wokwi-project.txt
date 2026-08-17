@@ -1,0 +1,7 @@
+Wokwi Virtual Simulation Quickstart:
+1. Open https://wokwi.com/ in your browser.
+2. Select 'ESP32' as the target board.
+3. Replace the entire code editor content with the code from 'src/main.cpp'.
+4. Open the 'diagram.json' tab and replace all JSON content with 'simulation/diagram.json'.
+5. Click 'Play' (Green Start Button).
+6. Click on any Ultrasonic Sensor during simulation to slide the distance and verify live outputs!
